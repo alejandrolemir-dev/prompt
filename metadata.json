@@ -1,0 +1,5 @@
+{
+  "name": "Cinematic Video Prompt Writer",
+  "description": "An AI-powered assistant that helps you write short, simple, and creative cinematic video prompts for AI video generation tools like Google Veo or Pika Labs. Input a character, location, and dialogue to generate a ready-to-use prompt.",
+  "requestFramePermissions": []
+}
